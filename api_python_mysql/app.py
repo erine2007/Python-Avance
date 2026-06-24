@@ -213,7 +213,7 @@ class ProductItem(Resource):
             # On vérifie que les données nécessaires sont présentes.
 
             return {
-                "error": "nom, prix et stock sont obligatoires"
+                "error": "nom, prix et stock sont totalement obligatoires"
             }, 400
             # On retourne une erreur 400 si le JSON est incomplet.
 
